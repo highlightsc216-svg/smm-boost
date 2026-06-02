@@ -1,0 +1,6 @@
+{
+  "name": "SMM Boost",
+  "description": "An interactive Social Media Marketing (SMM) Panel to buy views, likes, and followers with safe wallets and modern transitions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
